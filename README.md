@@ -52,15 +52,14 @@ Building today, learning every day, and solving problems that matter.
 
 ---
 
-## 💡 Projects I'm Planning
+## 🚀 Areas of Interest
 
-| Project | Purpose |
-|---------|---------|
-| MessMate | Shared expense management for students |
-| Smart QR Ordering | Digital ordering system for restaurants |
-| Voice Billing | Bengali voice-based billing for local businesses |
-
----
+- 🌐 Full Stack Web Development
+- 🤖 AI Agents & Intelligent Automation
+- ⚙️ Business Process Automation
+- 💡 Real-World Problem Solving
+- 🤝 Open Source Collaboration
+- 🧠 Data Structures & Algorithms
 
 ## 📊 GitHub Statistics
 
